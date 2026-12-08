@@ -2,19 +2,19 @@
 
 ## Who am I?
 
-Your no. 1 SEO expert and website developer for local businesses and brands in Negros Occidental and Oriental!
+I build websites, workflow automations, and managed AI agents for businesses.
 
-I am the Co-owner and Digital Marketing Lead of [RuralNative](https://ruralnative.io/), Moises Padilla's digital marketing business dedicated in helping local businesses in Negros Island get customers through sales-focused websites and effective online marketing strategies such as GEO, SEO, and Meta Ads.
+I run [RuralNative](https://ruralnative.io/), helping Philippine local businesses establish a credible online presence with a website, and helping businesses handle recurring work through scoped automations and managed AI agents.
 
-I am also the Website Manager of Searcher Insights, a lead generation engine for a family office named [Searcher Insights](https://searcherinsights.com/) dedicated on investing on search funds based in the United States, and an AI Website Developer for First Hit Marketing, a digital marketing agency based in Florida helping local businesses in the United States grow through effective digital marketing services.
+I built and managed Searcher Insights, a website serving the US search fund community, from December 2024 to September 2026. I also work in AI-assisted website development for First Hit Marketing.
 
-In short, I am one of your top choices as a digital marketing expert to help your local business grow in the Negros Island Region.
+Website subscriptions include eligible initial business-profile and search setup. Managed agents and automations are separate services, scoped to the work and with human approval for consequential actions.
 
 ## What are you proud of?
 
-I developed Searcher Insights, a lead generation engine for Sleyster Family Office who is a dedicated search fund investor in the US, build a website from nothing but a blank WordPress project to a relatively strong authority in the US search fund community within 6 months (October 2025 - March 2026).
+I built Searcher Insights from a blank WordPress project for the US search fund community and managed the website and search work for Sleyster Family Office. The following figures cover October 1, 2025 to March 31, 2026.
 
-- Site Conversions: 86 investment partnership inquiries for the Sleyster Family Office
+- Site conversions: 86 recorded conversions, comprising 52 membership registrations, 10 investment inquiries, and 24 newsletter subscriptions.
 - Average Ranking Position: 8.0 for all search queries the site appears on.
 - Unique Visitors: 4,700+ unique users and visitors, with 86 users from ChatGPT referral links.
 
